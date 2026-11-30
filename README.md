@@ -1,5 +1,8 @@
-## Hi there 👋
+## Eduardo Assis 👾
 
+**`Técnico em Informática`**
+
+<p>&emsp;&emsp;&emsp;&emsp;Concluinte do Curso Técnico em Informática pela UFCIMG (antigo CEFET-MG), apaixonado por técnologia, gosto de desenvolvimente de aplicativos, jogos e sistemas back-engine, interassado em segurança da informação</p>
 <!--
 **EduFort/EduFort** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
