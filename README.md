@@ -20,7 +20,7 @@
     align="left"
     alt="Java"
     title="Java"
-    width="150px"
+    width="100px"
     style="padding-right: 10px"
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original-wordmark.svg" 
 />
@@ -29,7 +29,7 @@
     align="left"
     alt="Python"
     title="Python"
-    width="150px"
+    width="100px"
     style="padding-right: 10px"
     src="//cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original-wordmark.svg" 
 />
@@ -38,7 +38,7 @@
     align="left"
     alt="PHP"
     title="PHP"
-    width="150px"
+    width="100px"
     style="padding-right: 10px"
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" 
 />
@@ -47,7 +47,7 @@
     align="left"
     alt="Cpp"
     title="Cpp"
-    width="150px"
+    width="100px"
     style="padding-right: 10px"
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-plain.svg" 
 />
@@ -56,7 +56,7 @@
     align="left"
     alt="C"
     title="C"
-    width="150px"
+    width="100px"
     style="padding-right: 10px"
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" 
 />
