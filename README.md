@@ -36,15 +36,6 @@
 
 <img 
     align="left"
-    alt="PHP"
-    title="PHP"
-    width="100px"
-    style="padding-right: 10px"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" 
-/>
-
-<img 
-    align="left"
     alt="Cpp"
     title="Cpp"
     width="100px"
@@ -56,12 +47,19 @@
     align="left"
     alt="C"
     title="C"
-    width="100px"
+    width="95px"
     style="padding-right: 10px"
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" 
 />
 
-
+<img 
+    align="left"
+    alt="PHP"
+    title="PHP"
+    width="100px"
+    style="padding-right: 10px"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" 
+/>
           
           
 
