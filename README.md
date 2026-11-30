@@ -4,8 +4,13 @@
 
 <p>&emsp;&emsp;Tenho 18 anos, vivo em Belo Horizonte/MG, sou concluinte do Curso Técnico em Informática pela UFCIMG (antigo CEFET-MG), apaixonado por técnologia, gosto de desenvolvimente de aplicativos, jogos e sistemas back-engine e interassado em segurança da informação.</p>
 
-[![Linkedin](https://custom-icon-badges.demolab.com/badge/-linkedin-339933?style=for-the-badge&logoSource=feather&logo=linkedin&color=0077B5&logoColor=white)](https://www.linkedin.com/in/eduardo-assis-72095624b/)
-
+<a href="https://www.linkedin.com/in/eduardo-assis-72095624b/" target="_blank">
+    <img
+        alt = "Linkedin"
+        title = "Linkedin"
+        src = "https://custom-icon-badges.demolab.com/badge/-linkedin-339933?style=for-the-badge&logoSource=feather&logo=linkedin&color=0077B5&logoColor=white"
+    />
+</a>
 <!--
 **EduFort/EduFort** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 Here are some ideas to get you started:
